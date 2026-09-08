@@ -1,12 +1,11 @@
-- 👋 Hi, I’m @Theanomicg
-- 👀 I’m interested in ... 
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Theanomicg
 
-<!---
-Theanomicg/Theanomicg is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm interested in technology, software, AI, and pretty much anything I can build or mess around with.
+
+Currently learning and working on different projects, mostly figuring things out as I go.
+
+I'm always open to collaborating on interesting projects or ideas.
+
+If you want to reach me, just send me a message here.
+
+**Fun fact:** I start a lot more projects than I finish.
